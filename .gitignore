@@ -1,0 +1,20 @@
+# Dependencies
+node_modules
+
+# Build
+dist
+dist-ssr
+
+# Env files (ne jamais pousser vos vraies clés sur GitHub !)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.DS_Store

@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Allow: /login
+Disallow: /candidatures/
+Disallow: /calendrier
+Disallow: /documents
+Disallow: /profil
+
+# Remplacez par votre vraie URL Vercel après déploiement :
+# Sitemap: https://votre-job-tracker.vercel.app/sitemap.xml

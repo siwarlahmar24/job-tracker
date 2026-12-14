@@ -1,0 +1,18 @@
+{
+  "name": "Job Tracker — Suivi de candidatures",
+  "short_name": "Job Tracker",
+  "description": "Suivez vos candidatures, entretiens, CV PDF et rappels de relance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

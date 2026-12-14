@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Principal -->
+    <title>Job Tracker — Suivi intelligent de candidatures & entretiens</title>
+    <meta
+      name="description"
+      content="Organisez et suivez toutes vos candidatures d'emploi en un seul endroit : statuts, entretiens, rappels de relance J+7, CV PDF par défaut, export CSV et calendrier interactif."
+    />
+    <meta
+      name="keywords"
+      content="job tracker, suivi candidatures, recherche emploi, gestion entretiens, application React, Supabase, Redux Toolkit, CV, relance recruteur"
+    />
+    <meta name="author" content="Siwar Lahmar" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <!-- Open Graph (LinkedIn, Facebook, WhatsApp) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Job Tracker" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta
+      property="og:title"
+      content="Job Tracker — Suivi de candidatures & entretiens"
+    />
+    <meta
+      property="og:description"
+      content="Centralisez vos candidatures, suivez vos entretiens sur un calendrier drag-and-drop, gérez vos CV PDF et ne ratez plus aucune relance."
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Job Tracker — Suivi de candidatures & entretiens"
+    />
+    <meta
+      name="twitter:description"
+      content="Application React & Supabase pour suivre vos candidatures, entretiens, CV PDF et rappels de relance."
+    />
+
+    <!-- Favicon & Web App Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- JSON-LD Structured Data (Schema.org WebApplication) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Job Tracker",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All",
+        "inLanguage": ["fr", "en"],
+        "description": "Application web moderne pour suivre ses candidatures d'emploi, gérer ses entretiens avec un calendrier interactif, stocker ses CV PDF et recevoir des rappels de relance.",
+        "featureList": [
+          "Authentification sécurisée avec Supabase Auth et Row Level Security",
+          "CRUD complet des candidatures et filtres en temps réel",
+          "Dashboard avec KPIs et objectif hebdomadaire",
+          "Calendrier interactif avec drag-and-drop et sélection de période",
+          "Stockage sécurisé de CV PDF par défaut et de documents",
+          "Notifications in-app et rappels de relance J+7",
+          "Export CSV compatible Excel",
+          "Mode sombre et interface multilingue FR / EN",
+          "Mode Démo sans inscription"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
